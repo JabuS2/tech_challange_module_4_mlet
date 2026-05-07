@@ -1,0 +1,40 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+
+.venv/
+venv/
+
+.DS_Store
+
+*.egg-info/
+dist/
+build/
+
+.ipynb_checkpoints/
+
+# Dados temporários
+data/output/
+
+# Experimentos intermediários
+model/experiments/
+
+# Resultados auxiliares
+feature_set_results.csv
+feature_set_results.json
+tuning_results.csv
+tuning_results.json
+expanded_dataset_results.csv
+expanded_dataset_results.json
+
+# Gráficos auxiliares
+prediction_comparison.png
+direction_confusion_matrix.png
+
+# Backups
+training_backup/
+
+# Outputs temporários de scripts
+scripts/output/

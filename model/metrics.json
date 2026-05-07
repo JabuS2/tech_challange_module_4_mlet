@@ -1,0 +1,66 @@
+{
+  "selection_rule": "menor MAPE, depois menor MAE, depois menor RMSE; Directional Accuracy apenas como desempate complementar",
+  "lstm": {
+    "mae": 0.47116854786872864,
+    "rmse": 0.611966073513031,
+    "mape": 2.5175929069519043,
+    "directional_accuracy": 53.888888888888886,
+    "precision": 0.6120689655172413,
+    "recall": 0.3697916666666667,
+    "f1_score": 0.461038961038961,
+    "confusion_matrix": [
+      [
+        246,
+        90
+      ],
+      [
+        242,
+        142
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.5040983606557377,
+        "recall": 0.7321428571428571,
+        "f1-score": 0.5970873786407767,
+        "support": 336.0
+      },
+      "1": {
+        "precision": 0.6120689655172413,
+        "recall": 0.3697916666666667,
+        "f1-score": 0.461038961038961,
+        "support": 384.0
+      },
+      "accuracy": 0.5388888888888889,
+      "macro avg": {
+        "precision": 0.5580836630864895,
+        "recall": 0.5509672619047619,
+        "f1-score": 0.5290631698398689,
+        "support": 720.0
+      },
+      "weighted avg": {
+        "precision": 0.5616826832485396,
+        "recall": 0.5388888888888889,
+        "f1-score": 0.5245282225864749,
+        "support": 720.0
+      }
+    }
+  },
+  "baseline_random_walk": {
+    "mae": 0.30221027135849,
+    "rmse": 0.42002731561660767,
+    "mape": 1.5496793985366821,
+    "note": "Random Walk prev? D+1 igual ao ?ltimo Close conhecido; ? baseline forte de pre?o, mas n?o ? baseline direcional adequado por prever movimento neutro."
+  },
+  "comparison_vs_baseline": {
+    "mae_improvement_pct": -55.907522848492384,
+    "rmse_improvement_pct": -45.6967322743412,
+    "mape_improvement_pct": -62.45895178894391
+  },
+  "training": {
+    "best_epoch": 69,
+    "best_val_loss": 0.003265631850808859,
+    "epochs_trained": 84,
+    "training_time_seconds": 165.06995177268982
+  }
+}
